@@ -5,23 +5,34 @@ nav_order: 2
 permalink: /docs/installation
 ---
 
-# Installation
+# Installation Guide
+
+## Unity Asset Store (Official)
+**Scene Size Analyzer** is a premium asset available on the Unity Asset Store. 
+
+> [!IMPORTANT]
+> This asset is currently **In Review** and will be available for purchase soon. Once published, you can install it directly via the Unity Package Manager.
+
+### Steps to Install:
+1. Purchase **Scene Size Analyzer** from the [Unity Asset Store](https://assetstore.unity.com/).
+2. In the Unity Editor, open the **Package Manager** (`Window > Package Manager`).
+3. Select **Packages: My Assets**.
+4. Find **Scene Size Analyzer** and click **Download**, then **Import**.
 
 ## Requirements
-- Unity 2021.3 LTS or higher (Recommended)
-- Works on Windows, macOS, and Linux editors.
+- **Unity Version**: 2019.4 LTS or higher.
+- **Render Pipeline**: Compatible with Built-in, URP, and HDRP.
+- **OS**: Windows, macOS, and Linux.
 
-## Option 1: Copy to Project (Recommended for local dev)
-
-1. Download the latest release from the repository.
-2. Unzip the package.
-3. Copy the `Assets/SceneSizeAnalyzer` folder into your Unity project's `Assets/` directory.
-
-## Option 2: Unity Asset Store (Coming Soon)
-We are currently processing our submission to the Unity Asset Store. Once approved, you will be able to install it directly via the Package Manager.
+## Manual Import
+If you have received a `.unitypackage` directly:
+1. Open your Unity Project.
+2. Go to `Assets > Import Package > Custom Package...`.
+3. Select the `SceneSizeAnalyzer.unitypackage` file.
+4. Ensure all files are selected and click **Import**.
 
 ## Verifying Installation
-After installation, check the top menu bar in Unity. You should see:
+Once imported, you should see a new menu item:
 `Tools > Scene Size Analyzer`
 
-If you see this menu, the installation was successful.
+If this menu is present, you are ready to begin!

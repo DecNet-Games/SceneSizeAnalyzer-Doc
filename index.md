@@ -4,55 +4,54 @@ title: Home
 nav_order: 1
 ---
 
-# Scene Size Analyzer
+# Scene Size Analyzer v1
 {: .fs-9 }
 
-Stop optimizing blindly. Get instant insights into your Unity scenes.
+Professional Performance & Build Size Optimization for Unity.
 {: .fs-6 .fw-300 }
 
 [Get Started](./docs/getting-started.html){: .btn .btn-primary .fs-5 .mb-4 .mb-md-0 .mr-2 }
-[View on GitHub](https://github.com/DecNet-Games/SceneSizeAnalyzer-Doc){: .btn .fs-5 .mb-4 .mb-md-0 }
+[View on Asset Store](https://assetstore.unity.com/){: .btn .fs-5 .mb-4 .mb-md-0 }
 
 ---
 
 ## What is Scene Size Analyzer?
 
-Scene Size Analyzer is a powerful **Editor-only** tool designed to help Unity developers visualize and reduce the memory footprint of their scenes. 
+Scene Size Analyzer is a high-end **Editor-only** toolkit designed for professional Unity developers to manage, track, and optimize scene performance and build size. 
 
-Instead of guessing why your build size is large or why a scene takes forever to load, get a detailed breakdown of object counts, renderer density, and asset duplication risks.
+Stop guessing why your build is bloated. Version 1 brings a suite of tools including automated risk analysis, asset deduplication, and a side-by-side comparison matrix.
 
-## Key Features
+## Core Features (v1)
 
-### 🔍 Deep Scene Analysis
-Scan your entire project or specific scenes to get metrics on:
-- **Object Count**: Total GameObjects in the scene.
-- **Renderer Count**: Number of active renderers (Meshes, Skinned Meshes).
-- **Disk Size**: Estimated build size of the scene assets.
+### 📊 Scene Analysis Dashboard
+Get instant metrics on Object Counts, Renderer Density, and Light Sources. The dashboard color-codes scenes by risk, so you know exactly where to optimize first.
 
-### ♻️ Asset Deduplication
-Identify duplicated assets (Textures, Meshes, Audio) that are wasting precious disk space. Our smart hashing algorithm finds identical files even if they have different names.
+### ⚖️ Scene Comparison Matrix
+Compare two scenes side-by-side. See exactly how poly-counts, light counts, and estimated sizes differ between different versions of your levels.
 
-### 🤖 CI/CD Automation
-Integrate performance checks into your build pipeline. The **Headless Scanner** runs in batch mode, analyzes scenes, and can fail the build if risk thresholds are exceeded.
+### 🤖 Automated Demo Builder
+Generate "Stress Test" scenes (Polygon Nightmare, Lighting Hell) to verify your optimization thresholds and ensure your hardware can handle the load.
 
-### 🔥 Visualization
-Use the **Scene Heatmap** to visually identify areas with high object density directly in the Scene View.
+### ♻️ Deep Clean Deduplication
+Find identical textures, audio clips, and meshes wasting space. Our MD5 hashing algorithm identifies duplicates even if they have different names.
+
+### 🏗️ Build Size Forecasting
+Predict the final disk footprint of your scenes before you even hit the build button.
 
 ---
 
-## Why use it?
+## Comparison Table
 
-| **Pain Point** | **Solution** |
+| **Feature** | **Benefit** |
 |:---|:---|
-| "My APK/IPA size is too big!" | Pinpoint the exact scenes and assets contributing to the bloat. |
-| "This level runs slow on mobile." | Identify high renderer counts and object density instantly. |
-| "We have duplicate textures everywhere." | Find and consolidate duplicates with the Asset Deduplicator. |
-| "Did we break performance limits?" | run automated checks in your CI pipeline. |
+| **Risk Thresholds** | Catch "Too many lights" or "High Poly" errors before they reach QA. |
+| **HTML Reporting** | Export professional performance reports for team reviews. |
+| **Heatmap View** | Visually spot high-poly areas directly in the Scene View. |
+| **CI/CD Ready** | Run headless scans in your build pipeline with automated pass/fail. |
 
 ---
 
-## Installation
+## Quick Links
 
-Ready to optimize?
-
-[Install Now](./docs/getting-started.html){: .btn .btn-blue }
+[Installation](./docs/installation.html){: .btn .btn-blue }
+[Troubleshooting](./docs/troubleshooting.html){: .btn .btn-outline }

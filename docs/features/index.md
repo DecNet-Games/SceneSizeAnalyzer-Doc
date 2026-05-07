@@ -8,9 +8,11 @@ permalink: /docs/features
 
 # Features
 
-Explore the tools included in the Scene Size Analyzer package.
+Version 1 of **Scene Size Analyzer** includes a suite of professional tools for scene optimization and build size management.
 
-- [Scene Analysis](./scene-analysis.html)
+- [Scene Analysis & Dashboard](./scene-analysis.html)
+- [Scene Comparison Matrix](./scene-comparison.html)
+- [Automated Demo Builder](./demo-builder.html)
 - [Asset Deduplication](./asset-deduplication.html)
 - [CI/CD (Headless Mode)](./headless-scanner.html)
 - [Heatmap Visualization](./heatmap.html)

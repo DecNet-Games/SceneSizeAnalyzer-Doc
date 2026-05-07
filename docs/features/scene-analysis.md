@@ -5,29 +5,28 @@ parent: Features
 nav_order: 1
 ---
 
-# Scene Analysis Dashboard
+# Scene Analysis & Dashboard
 
-The core of the tool is the Scene Analysis Dashboard. It provides a high-level view of your project's strictness against performance budgets.
+The Dashboard is the central hub of **Scene Size Analyzer v1**. It provides a comprehensive overview of all scenes in your project.
 
-## Dashboard Columns
+## Key Metrics
 
-### Risk Level
-The risk is calculated based on `AnalysisSettings`. Default limits (configurable):
-- **Low Risk**: < 50k Objects, < 500k Triangles
-- **Medium Risk**: < 100k Objects, < 1M Triangles
-- **High Risk**: Exceeds above limits.
+### Performance Risk
+Calculated based on your `AnalysisSettings`. 
+- **Object Count**: Total GameObjects.
+- **Light Count**: Total active light sources (Point, Spot, Directional).
+- **Triangle Count**: Estimated total vertices/triangles in the scene.
 
-### Object Count
-The total number of GameObjects in the scene hierarchy. High object counts increase CPU overhead due to transform updates.
+### Build Forecasting
+The tool predicts the total build size contribution of your scenes. 
+> [!TIP]
+> This forecast is updated in real-time as you optimize assets, helping you hit your target size for mobile stores (e.g., staying under the 200MB cellular download limit).
 
-### Renderer Count
-The number of active `MeshRenderer`, `SkinnedMeshRenderer`, and `SpriteRenderer` components. This directly impacts draw calls and GPU load.
+## Analysis Settings
+You can customize the thresholds for your project:
+- **Mobile Mode**: A one-click toggle that lowers all thresholds for strict mobile performance.
+- **Vertex Limit**: Default 500k.
+- **Light Limit**: Default 25.
 
-### Estimated Size
-This is an **estimation** of the build size contribution of the scene. It sums the imported size of all assets (Textures, Models, Audio) referenced by the scene.
-> **Note**: This does not account for asset sharing between scenes (unless you use the dedicated Build Report tool) or Asset Bundles.
-
-## Actions
-- **Ping**: Highlights the scene file in the Project view.
-- **Open**: Opens the scene additively for inspection.
-- **Details**: Opens a detailed breakdown of assets within the scene.
+## Exporting Reports
+Click the **"Export HTML"** button to generate a professional report. This is ideal for weekly lead developer reviews or performance audits.
